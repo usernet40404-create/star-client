@@ -1,0 +1,21 @@
+
+{
+  "schemaVersion": 1,
+  "id": "starclient",
+  "version": "1.0.0",
+  "name": "Star Client",
+  "description": "A configurable client-side hit macro with a custom GUI.",
+  "authors": ["Star Client"],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.starclient.StarClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
