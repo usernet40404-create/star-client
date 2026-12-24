@@ -50,7 +50,7 @@ public class StarScreen extends Screen {
     @Override
     public void render(DrawContext context,
                        int mouseX, int mouseY, float delta) {
-        this.renderBackground(context, mouseX, mouseY, delta);
+        context.fill(0, 0, this.width, this.height, 0xCC101020);
 
         int center = this.width / 2;
 
